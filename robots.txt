@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cartas-amor-pro.vercel.app/sitemap.xml
